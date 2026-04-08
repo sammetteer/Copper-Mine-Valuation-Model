@@ -130,4 +130,9 @@ README.md
 This model is a simplified representation suitable for portfolio analysis, benchmarking, and educational use.  
 It is not intended to replace detailed engineering studies or NI 43‑101 technical reports.
 
+---
 
+# About the Author
+
+Samuel Metteer (M.Sc. P.Geo)
+Experience in mine operations, grade control, and technical analysis. Interested in transitioning into mining economics and market‑facing roles, with a focus on asset valuation, cost modeling, and investment‑relevant insights.
